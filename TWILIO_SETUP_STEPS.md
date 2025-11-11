@@ -7,13 +7,13 @@ You need **4 pieces of information** from your Twilio account:
 ### 1. Account SID
 - **Where**: Twilio Console Dashboard (main page)
 - **Format**: Starts with `AC` followed by 32 characters
-- **Example**: `AC1234567890abcdef1234567890abcdef`
+- **Example**: `ACxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 - **How to get**: Log into Twilio Console, it's on the dashboard
 
 ### 2. Auth Token
 - **Where**: Twilio Console Dashboard (click "Show" to reveal)
 - **Format**: Long secret string
-- **Example**: `abc123def456ghi789jkl012mno345pqr678`
+- **Example**: `xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx`
 - **How to get**: Click "Show" next to Auth Token on dashboard
 - **⚠️ Important**: Keep this SECRET - it's like a password!
 
@@ -59,8 +59,8 @@ Open the `.env` file and find these lines (they might be commented out with `#`)
 
 ```env
 # Twilio Credentials
-TWILIO_ACCOUNT_SID=AC1234567890abcdef1234567890abcdef
-TWILIO_AUTH_TOKEN=abc123def456ghi789jkl012mno345pqr678
+TWILIO_ACCOUNT_SID=YOUR_ACCOUNT_SID_HERE
+TWILIO_AUTH_TOKEN=YOUR_AUTH_TOKEN_HERE
 TWILIO_PHONE_NUMBER=+15551234567
 TWILIO_WHATSAPP_NUMBER=whatsapp:+14155238886
 ```
@@ -134,8 +134,8 @@ JWT_SECRET=saheli-super-secret-jwt-key-change-this-in-production-2024
 # EMAIL_FROM=your-email@gmail.com
 
 # Twilio Credentials
-TWILIO_ACCOUNT_SID=AC1234567890abcdef1234567890abcdef
-TWILIO_AUTH_TOKEN=abc123def456ghi789jkl012mno345pqr678
+TWILIO_ACCOUNT_SID=YOUR_ACCOUNT_SID_HERE
+TWILIO_AUTH_TOKEN=YOUR_AUTH_TOKEN_HERE
 TWILIO_PHONE_NUMBER=+15551234567
 TWILIO_WHATSAPP_NUMBER=whatsapp:+14155238886
 ```

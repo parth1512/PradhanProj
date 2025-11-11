@@ -2,3 +2,11 @@ node_modules/
 *.log
 .DS_Store
 
+# Environment variables - NEVER commit these!
+.env
+.env.local
+.env.*.local
+.env.bak
+*.env
+*.env.bak
+
